@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Mateusz 👋
 
-<!--
-**MateuszZ04/MateuszZ04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer passionate about building fast, accessible, and user-friendly web applications.
 
-Here are some ideas to get you started:
+ About Me
+ Frontend Developer specializing in Html, CSS and TypeScript
+ Focused on clean UI, responsive design, and great user experiences
+ Currently learning Next.js, performance optimization, and Figma
+ Open to Frontend Developer opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Skills:
+
+- React
+- TypeScript
+- JavaScript
+- HTML
+- CSS
+- Tailwind CSS
+
+Contact:
+
+-https://www.linkedin.com/in/mateusz-zawrzykraj-71b806413/
+-email: mateuszzawrzykraj@gmail.com
+  
